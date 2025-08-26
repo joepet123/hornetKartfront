@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://hornetkart.com/sitemap.xml
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /checkout/
+Disallow: /cart/
+Disallow: /_next/
+Disallow: /node_modules/
+
+# Allow keyword pages
+Allow: /
+
+# Crawl delay
+Crawl-delay: 1
